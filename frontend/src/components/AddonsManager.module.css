@@ -1,0 +1,45 @@
+.backdrop { position:fixed; inset:0; background:rgba(5,5,10,.88); backdrop-filter:blur(8px); z-index:500; display:flex; align-items:flex-start; justify-content:center; padding:6vh 1rem; overflow-y:auto; }
+.modal { background:var(--bg2); border:1px solid var(--border2); border-radius:var(--radius-lg); width:100%; max-width:540px; }
+.hdr { display:flex; align-items:flex-start; justify-content:space-between; padding:1.4rem 1.4rem 1rem; border-bottom:1px solid var(--border); }
+.title { font-family:var(--font-display); font-size:21px; letter-spacing:2px; font-weight:normal; }
+.sub { font-size:11px; color:var(--muted); margin-top:3px; }
+.closeBtn { background:none; border:none; color:var(--muted); font-size:18px; padding:4px; cursor:pointer; transition:color var(--transition); }
+.closeBtn:hover { color:var(--text); }
+.addForm { display:flex; gap:8px; padding:1rem 1.4rem; border-bottom:1px solid var(--border); }
+.input { flex:1; background:var(--bg3); border:1px solid var(--border2); color:var(--text); font-size:12px; padding:9px 12px; border-radius:var(--radius); outline:none; transition:border-color var(--transition); }
+.input:focus { border-color:var(--accent); }
+.input::placeholder { color:var(--muted); }
+.addBtn { background:var(--accent); border:none; color:#fff; font-size:12px; font-weight:500; padding:9px 20px; border-radius:var(--radius); transition:background var(--transition); white-space:nowrap; cursor:pointer; }
+.addBtn:hover:not(:disabled) { background:var(--accent2); }
+.addBtn:disabled { opacity:.5; cursor:not-allowed; }
+.ok  { font-size:11px; color:#4ade80; padding:0 1.4rem .75rem; }
+.err { font-size:11px; color:var(--accent2); padding:0 1.4rem .75rem; }
+.section { padding:.9rem 1.4rem; border-bottom:1px solid var(--border); }
+.section:last-of-type { border-bottom:none; }
+.sLabel { font-size:9px; letter-spacing:2px; color:var(--muted); margin-bottom:8px; }
+.preset { display:flex; align-items:center; justify-content:space-between; padding:7px 0; border-bottom:1px solid rgba(255,255,255,.03); }
+.preset:last-child { border-bottom:none; }
+.presetName { font-size:12px; font-weight:400; }
+.presetNote { font-size:10px; color:var(--muted); margin-top:2px; }
+.useBtn { background:var(--bg3); border:1px solid var(--border2); color:var(--text2); font-size:10px; padding:4px 11px; border-radius:var(--radius); cursor:pointer; transition:all var(--transition); white-space:nowrap; }
+.useBtn:hover { border-color:var(--accent); color:var(--accent); }
+.addonRow { display:flex; align-items:flex-start; justify-content:space-between; gap:10px; padding:9px 0; border-bottom:1px solid rgba(255,255,255,.03); }
+.addonRow:last-child { border-bottom:none; }
+.addonLeft { display:flex; align-items:flex-start; gap:9px; flex:1; min-width:0; }
+.adot { width:6px; height:6px; border-radius:50%; margin-top:5px; flex-shrink:0; }
+.adotOn  { background:#4ade80; }
+.adotOff { background:var(--muted); }
+.aName { font-size:12px; font-weight:400; }
+.aMeta { display:flex; gap:4px; margin-top:3px; flex-wrap:wrap; }
+.tagGreen { font-size:9px; background:rgba(74,222,128,.1); color:#4ade80; padding:1px 5px; border-radius:2px; }
+.tagGray  { font-size:9px; background:var(--bg3); color:var(--muted); padding:1px 5px; border-radius:2px; }
+.addonRight { display:flex; align-items:center; gap:5px; flex-shrink:0; }
+.tog { font-size:10px; padding:4px 11px; border-radius:var(--radius); border:1px solid transparent; cursor:pointer; transition:all var(--transition); }
+.togOn  { background:rgba(74,222,128,.1); border-color:rgba(74,222,128,.3); color:#4ade80; }
+.togOff { background:var(--bg3); border-color:var(--border); color:var(--muted); }
+.del { background:none; border:none; color:var(--muted); font-size:13px; padding:3px 5px; cursor:pointer; transition:color var(--transition); }
+.del:hover { color:var(--accent); }
+.noAddons { font-size:11px; color:var(--muted); }
+.foot { padding:1rem 1.4rem; font-size:10px; color:var(--muted); display:flex; flex-direction:column; gap:5px; }
+.foot a { color:var(--accent2); }
+.footNote { line-height:1.5; }

@@ -1,0 +1,18 @@
+.panel { display:flex; flex-direction:column; background:var(--bg2); min-height:0; overflow:hidden; }
+.header { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 14px; border-bottom:1px solid var(--border); flex-shrink:0; }
+.title { font-family:var(--font-display); font-size:13px; letter-spacing:2px; color:var(--muted); }
+.sel { background:var(--bg3); border:1px solid var(--border); color:var(--text); font-size:11px; padding:4px 8px; border-radius:var(--radius); outline:none; cursor:pointer; }
+.list { overflow-y:auto; flex:1; }
+.ep { width:100%; display:flex; align-items:center; gap:9px; padding:7px 14px; background:none; border:none; cursor:pointer; border-left:2px solid transparent; transition:background var(--transition); text-align:left; }
+.ep:hover { background:var(--bg3); }
+.epActive { background:rgba(230,57,70,.07) !important; border-left-color:var(--accent) !important; }
+.epNum { font-family:var(--font-display); font-size:16px; color:var(--accent); min-width:24px; }
+.epThumb { width:68px; height:38px; object-fit:cover; border-radius:2px; background:var(--bg3); flex-shrink:0; }
+.epInfo { flex:1; min-width:0; }
+.epName { font-size:11px; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.epDate { font-size:10px; color:var(--muted); margin-top:2px; }
+.loading { display:flex; gap:5px; justify-content:center; padding:2rem; }
+.loading span { width:5px; height:5px; background:var(--accent); border-radius:50%; animation:b 1.2s infinite ease-in-out; }
+.loading span:nth-child(2) { animation-delay:.2s; }
+.loading span:nth-child(3) { animation-delay:.4s; }
+@keyframes b { 0%,80%,100%{transform:scale(.6);opacity:.4} 40%{transform:scale(1);opacity:1} }
